@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vyoletcom – Impression et publicité depuis 2016</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;800&family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--p:#5C4A99;--l:#D9B3D4;--bg:#fff;--ink:#2A2150;--soft:#F6EFF5;--line:#E6D7E4;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17132A;--ink:#F1E9F3;--soft:#211B3A;--line:#3A3160}}
+:root[data-theme="dark"]{--bg:#17132A;--ink:#F1E9F3;--soft:#211B3A;--line:#3A3160}
+html{scroll-padding-top:90px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 Lexend,system-ui,Arial,sans-serif}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:#fff;z-index:10}
+img{max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--l);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:#fff;border-bottom:1px solid #eadff0}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:6px;padding-bottom:6px}
+header img{height:46px;display:block}
+nav{display:flex;gap:22px;font-size:15px}
+nav a{text-decoration:none;color:#2A2150;font-weight:600}
+nav a:hover{color:var(--p)}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;background:var(--l);color:#2A2150;font-weight:600;text-decoration:none;border:2px solid var(--l)}
+.btn.o{background:transparent;color:#fff;border-color:#fff}
+.btn.d{background:var(--p);border-color:var(--p);color:#fff}
+.hero{position:relative;background:var(--p);color:#fff;overflow:hidden;padding:96px 0 104px}
+.hero::before{content:"";position:absolute;top:0;right:0;bottom:0;left:0;background:url(data:image/png;base64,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) 0 0/205px 301px repeat}
+.hero .wrap{position:relative}
+.hero h1{font-size:46px;font-size:clamp(38px,7vw,76px);line-height:1.04;font-weight:800;margin:0 0 22px;max-width:11em;letter-spacing:-.02em}
+.hero p{font-size:19px;max-width:30em;margin:0 0 32px;color:#efe3ee}
+.hero .btn+.btn{margin-left:10px}
+section{padding:80px 0}
+h2{font-size:30px;font-size:clamp(28px,4.4vw,42px);line-height:1.12;margin:0 0 14px;font-weight:800;letter-spacing:-.01em}
+.lead{max-width:36em;margin:0 0 40px;opacity:.85}
+.soft{background:var(--soft)}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 40px;margin:0;padding:0;list-style:none}
+.svc li{padding:18px 0;border-top:2px solid var(--p)}
+.svc b{display:block;font-size:18px;margin-bottom:2px}
+.svc span{opacity:.8;font-size:15px}
+.about{display:grid;gap:40px;grid-template-columns:1fr}
+.since{font-size:100px;font-size:clamp(90px,18vw,170px);font-weight:800;line-height:.9;color:var(--p);letter-spacing:-.04em}
+@media (min-width:800px){.about{grid-template-columns:auto 1fr;align-items:center;gap:70px}}
+.packs{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:22px}
+.pack{background:var(--bg);border:2px solid var(--line);border-radius:22px;padding:28px;display:flex;flex-direction:column}
+.pack h3{margin:0;font-size:24px;font-weight:800}
+.pack .for{margin:4px 0 18px;font-size:14px;opacity:.75}
+.pack ul{list-style:none;margin:0 0 24px;padding:0;flex:1}
+.pack li{padding:9px 0;border-top:1px solid var(--line);font-size:15px}
+.pack.f{background:var(--p);color:#fff;border-color:var(--p)}
+.pack.f li{border-color:rgba(255,255,255,.25)}
+@media (min-width:760px){.pack.f{grid-column:span 2}.pack.f ul{columns:2;column-gap:36px}.pack.f li{break-inside:avoid}}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:24px;counter-reset:s;padding:0;list-style:none;margin:0}
+.steps li{counter-increment:s;padding-top:16px;border-top:2px solid var(--p)}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--l);color:#2A2150;font-weight:800;margin-bottom:10px}
+.steps b{display:block}
+.steps span{font-size:15px;opacity:.8}
+.cta{background:var(--l) url(data:image/png;base64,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) 0 0/205px 301px repeat;text-align:center}
+.cta .wrap>div{background:var(--p);color:#fff;border-radius:26px;padding:48px 24px;max-width:640px;margin:0 auto}
+.cta p{max-width:30em;margin:0 auto 24px}
+.cta .btn.d{background:var(--l);border-color:var(--l);color:#2A2150}
+.ct{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:center;margin-top:26px;font-size:15px}
+footer{background:var(--p);color:#fff;padding:44px 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:28px;align-items:center;justify-content:space-between}
+footer img{width:72px;height:72px;border-radius:16px}
+footer p{margin:2px 0;font-size:15px}
+@media (max-width:640px){header .wrap{flex-wrap:wrap;justify-content:space-between}nav{order:3;width:100%;justify-content:space-between;gap:10px;font-size:13px;padding:2px 2px 6px}.hero .btn+.btn{margin:12px 0 0}section{padding:60px 0}}
+
+button.btn{font:inherit;font-weight:600;cursor:pointer}
+.pack.cu{border-style:dashed;border-color:var(--p)}
+.ov{position:fixed;top:0;right:0;bottom:0;left:0;z-index:100;background:rgba(42,33,80,.65);display:flex;align-items:center;justify-content:center;padding:12px}
+.ov[hidden]{display:none}
+.lock{overflow:hidden}
+#dlg{width:100%;max-width:580px;max-height:92vh;border-radius:24px;background:var(--bg);color:var(--ink);overflow:auto;-webkit-overflow-scrolling:touch}
+.dh{position:sticky;top:0;background:var(--p);color:#fff;padding:20px 24px;display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.dh h3{margin:0;font-size:22px;font-weight:800}.dh p{margin:2px 0 0;font-size:14px;opacity:.85}
+.dh button{background:var(--l);color:#2A2150;border:0;width:36px;height:36px;border-radius:50%;font-size:20px;cursor:pointer;flex:none}
+.db{padding:8px 24px 24px}
+.r{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 14px;padding:13px 0;border-bottom:1px solid var(--line)}
+.r label{font-weight:600;font-size:15px;flex:1 1 200px}
+.c{display:flex;align-items:center;gap:8px}
+.c input,.c select,.db textarea{font:inherit;color:inherit;background:var(--soft);border:2px solid var(--line);border-radius:12px;padding:8px 12px}
+.c input{width:84px;text-align:center}.c select{min-width:120px}
+.c button{width:36px;height:36px;border-radius:50%;border:0;background:var(--l);color:#2A2150;font-size:20px;font-weight:800;cursor:pointer}
+.db label.t{display:block;font-weight:600;margin:20px 0 6px;font-size:15px}
+.db textarea{width:100%;min-height:110px;resize:vertical}
+.db small{display:block;margin:8px 0 18px;opacity:.75}
+.db .btn{display:block;text-align:center}
+
+@keyframes up{from{transform:translateY(110%)}}
+@keyframes fi{from{opacity:0;transform:translateY(16px)}}
+@keyframes dr{to{background-position:205px 301px}}
+@keyframes pf{from{opacity:0}}
+@keyframes dp{from{opacity:0;transform:translateY(26px) scale(.96)}}
+@keyframes bf{from{opacity:0}}
+.hero::before{animation:dr 50s linear infinite,pf 1.6s ease backwards}
+.cta{animation:dr 60s linear infinite}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.14em;margin-bottom:-.14em}
+.w i{display:inline-block;font-style:normal;animation:up .95s cubic-bezier(.2,.8,.2,1) var(--d) backwards}
+.hero p{animation:fi .9s ease .95s backwards}
+.hero .btn{animation:fi .9s ease 1.15s backwards;transition:transform .25s,box-shadow .25s}
+.hero .btn+.btn{animation-delay:1.3s}
+.btn{transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(42,33,80,.28)}
+.pack{animation:fi .8s ease backwards;animation-delay:calc(var(--i)*70ms)}
+.ov:not([hidden]){animation:bf .3s ease}
+.ov:not([hidden]) #dlg{animation:dp .38s cubic-bezier(.2,.8,.2,1)}
+.r{animation:fi .45s ease .12s backwards}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+@media (max-width:640px){.ov{padding:0}#dlg{max-width:none;max-height:none;height:100%;border-radius:0}}
+.db .btn{display:block;width:100%;text-align:center;margin-top:12px}
+.btn.o2{background:transparent;color:var(--ink);border-color:var(--p)}
+.st{margin:14px 0 0;font-size:14px;opacity:.75}
+.mn{display:block;font-weight:400;font-size:12px;opacity:.7}
+.er{color:#c0392b;font-weight:600;margin:0}
+.nojs{background:var(--soft);border:2px dashed var(--p);border-radius:14px;padding:14px 18px;margin:0 0 28px;font-size:15px}
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:50;border:0;border-radius:999px;background:var(--p);color:#fff;font:inherit;font-weight:600;padding:14px 22px;box-shadow:0 8px 24px rgba(42,33,80,.4);cursor:pointer}
+.fab[hidden]{display:none}
+.fab b{display:inline-grid;place-items:center;min-width:24px;height:24px;border-radius:12px;background:var(--l);color:#2A2150;margin-left:6px;font-size:14px}
+.ci{border:2px solid var(--line);border-radius:16px;padding:16px;margin-top:16px}
+.ch{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.ch button{background:none;border:0;color:var(--p);font:inherit;font-weight:600;cursor:pointer;text-decoration:underline}
+.ci ul{list-style:none;margin:10px 0 0;padding:0}
+.ci li{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-top:1px solid var(--line);font-size:15px}
+.cn{margin:10px 0 0;padding:10px 12px;background:var(--soft);border-radius:10px;font-size:14px;white-space:pre-wrap}
+.empty{margin:24px 0 8px}
+
+.intro{position:fixed;top:0;right:0;bottom:0;left:0;z-index:200;background:#5C4A99;display:grid;place-content:center;justify-items:center;gap:18px;animation:cur 2.3s cubic-bezier(.76,0,.24,1) forwards}
+@keyframes cur{0%,72%{transform:none}99%{transform:translateY(-100%)}100%{transform:translateY(-100%);visibility:hidden}}
+@keyframes ip{from{opacity:0;transform:scale(.4) rotate(-14deg)}}
+@keyframes ld{from{width:0}to{width:100%}}
+.intro img{width:150px;height:150px;border-radius:34px;animation:ip 1.2s cubic-bezier(.2,.9,.3,1.25) backwards}
+.intro span{color:#fff;font-weight:800;letter-spacing:.04em;animation:fi .8s ease .6s backwards}
+.intro b{display:block;width:130px;height:4px;border-radius:4px;background:rgba(255,255,255,.25);overflow:hidden}
+.intro b::after{content:"";display:block;height:100%;background:var(--l);animation:ld 1.6s ease forwards}
+main{overflow-x:clip}
+.hero::after{content:"";position:absolute;top:0;right:0;bottom:0;left:0;background:radial-gradient(460px circle at var(--mx,72%) var(--my,28%),rgba(217,179,212,.25),transparent 62%);pointer-events:none}
+.hero{padding-bottom:130px}
+.hv{position:absolute;right:-4%;top:50%;width:min(62vw,600px);mix-blend-mode:lighten;pointer-events:none;animation:fl 9s ease-in-out infinite,hvi 1.6s ease 2s backwards}
+@keyframes fl{0%,100%{transform:translateY(-50%) rotate(-3deg)}50%{transform:translateY(calc(-50% - 24px)) rotate(3deg)}}
+@keyframes hvi{from{opacity:0}}
+.bb{position:absolute;width:var(--s);height:var(--s);background:var(--l);border-radius:50% 50% 6% 50%;opacity:.9;pointer-events:none;animation:fb var(--t) ease-in-out infinite}
+.bb.w2{background:#fff;opacity:.75}
+@keyframes fb{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-26px) rotate(14deg)}}
+.mq{background:var(--l);color:#2A2150;transform:rotate(-1.6deg);margin:-52px -20px 0;position:relative;z-index:3;overflow:hidden;padding:15px 0;white-space:nowrap;box-shadow:0 10px 30px rgba(42,33,80,.2)}
+.tr{display:inline-flex;align-items:center;gap:26px;padding-left:26px;animation:mq 34s linear infinite}
+.mq:hover .tr{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-50%)}}
+.tr span{font-size:clamp(18px,3vw,26px);font-weight:800;letter-spacing:-.01em}
+.dot{width:14px;height:14px;background:var(--p);border-radius:50% 50% 6% 50%;flex:none}
+#services{padding-top:120px}
+.pack{transition:transform .3s ease,box-shadow .3s ease}
+.pack:hover{box-shadow:0 22px 44px rgba(42,33,80,.2)}
+button.btn{position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;top:0;left:-70%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);transition:left .6s ease}
+.btn:hover::after{left:130%}
+.btn{position:relative;overflow:hidden}
+.since{background:linear-gradient(100deg,var(--p) 30%,var(--l) 50%,var(--p) 70%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:sh 6s linear infinite}
+@keyframes sh{to{background-position:-250% 0}}
+@media (max-width:640px){.hero i.bb:nth-of-type(1){left:auto!important;right:8%;top:5%!important;--s:44px!important}.hv{width:92vw;right:-30vw;top:72%;opacity:.4}.hero{padding-bottom:110px}}
+@media (prefers-reduced-motion:reduce){.intro{display:none!important}}
+
+/* version calme */
+.hero{padding:96px 0 104px}
+.hero::after{background:radial-gradient(520px circle at 78% 30%,rgba(217,179,212,.12),transparent 65%)}
+.bt{display:flex;flex-wrap:wrap;gap:12px}
+.hero .btn+.btn{margin:0!important}
+.mq{transform:none;margin:0;box-shadow:none;background:var(--soft);color:var(--p);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0}
+.tr{gap:22px;animation-duration:80s}
+.tr span{font-size:16px;font-weight:600;letter-spacing:.02em}
+.dot{width:8px;height:8px;background:var(--l)}
+#services{padding-top:80px}
+.since{background:none;-webkit-text-fill-color:currentColor;color:var(--p);animation:none}
+.pack:hover{box-shadow:0 14px 32px rgba(42,33,80,.12)}
+@media (max-width:640px){.hero{padding:64px 0 72px}.bt .btn{flex:1 1 100%;text-align:center}}
+
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .8s ease var(--d,0s),transform .9s cubic-bezier(.2,.8,.2,1) var(--d,0s)}
+.js .rv.l{transform:translateX(-44px)}.js .rv.r{transform:translateX(44px)}.js .rv.z{transform:scale(.94)}
+.js .rv.in{opacity:1;transform:none}
+.pack{animation:none}
+h2::after{content:"";display:block;height:4px;width:64px;background:var(--l);border-radius:4px;margin-top:14px}
+.js h2::after{width:0;transition:width .9s ease .35s}
+.js h2.in::after{width:64px}
+.cta h2::after{margin-left:auto;margin-right:auto;background:var(--l)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px;margin-top:56px}
+.stats>div{background:var(--soft);border-radius:20px;padding:26px 24px}
+.stats b{display:block;font-size:38px;font-size:clamp(34px,5vw,48px);font-weight:800;line-height:1.1;color:var(--p)}
+.stats span{display:block;margin-top:6px;font-size:15px;opacity:.8}
+.fc{margin-left:0}
+header img{height:56px}
+@media (max-width:640px){header img{height:50px}}
+
+.wrap,header .wrap{max-width:1760px;padding-left:20px;padding-right:20px;padding-left:clamp(20px,4vw,72px);padding-right:clamp(20px,4vw,72px)}
+.hero h1{max-width:13em}.hero p{max-width:36em}
+.hr{display:flex;align-items:center;gap:14px}
+.lg{display:flex;border:2px solid #E6D7E4;border-radius:999px;padding:2px}
+.lg button{border:0;background:none;font:inherit;font-size:13px;font-weight:600;padding:6px 11px;border-radius:999px;cursor:pointer;color:#2A2150}
+.lg button[aria-pressed=true]{background:var(--p);color:#fff}
+.na .w i{animation:none!important}
+.mq,.lg{direction:ltr}
+html[lang=ar] body,html[lang=ar] button,html[lang=ar] input,html[lang=ar] select,html[lang=ar] textarea{font-family:Cairo,Tahoma,Lexend,sans-serif}
+html[lang=ar] *{letter-spacing:0!important}
+html[lang=ar] .hero h1{line-height:1.25}
+@media (max-width:640px){.hr .btn{display:none}}
+
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+button,.btn,.lg button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+#sp{position:fixed;top:env(safe-area-inset-top,0px);left:0;height:3px;width:0;background:linear-gradient(90deg,var(--p),var(--l));z-index:11;pointer-events:none}
+header{transition:box-shadow .3s}header.sc{box-shadow:0 8px 28px rgba(42,33,80,.12)}
+nav a{position:relative}
+nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--l);transform:scaleX(0);transition:transform .3s}
+nav a.act{color:var(--p)}nav a.act::after{transform:none}
+.au{position:absolute;width:560px;height:560px;border-radius:50%;filter:blur(70px);pointer-events:none;animation:au 20s ease-in-out infinite alternate}
+.a1{top:-180px;right:4%;background:radial-gradient(circle,rgba(217,179,212,.38),transparent 68%)}
+.a2{bottom:-260px;left:18%;background:radial-gradient(circle,rgba(140,118,214,.4),transparent 68%);animation-duration:26s}
+@keyframes au{to{transform:translate(-70px,50px) scale(1.18)}}
+.ic{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:var(--soft);color:var(--p);margin-bottom:12px;transition:background .3s,color .3s,transform .3s}
+.ic svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.svc li:hover .ic{background:var(--p);color:#fff;transform:rotate(-6deg) scale(1.06)}
+.pack.f{background:var(--p) url(data:image/png;base64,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) 0 0/205px 301px}
+.r.off .c{display:none}
+.r.off label{opacity:.8}
+.pick{width:20px;height:20px;accent-color:var(--p);margin:0;margin-inline-end:10px;vertical-align:middle}
+.r label{cursor:pointer}
+.hero::after{display:none}
+.au{display:none}
+.hero::before{animation-duration:28s,1.6s}
+.cta{animation-duration:40s}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);background:#2A2150;color:#fff;padding:12px 20px;border-radius:999px;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:300;font-size:15px;max-width:90vw;text-align:center}.toast.on{opacity:1;transform:translate(-50%,0)}
+.ct a,footer a{position:relative;z-index:2;text-decoration:underline;text-underline-offset:3px}
+.pv{margin:20px auto 0;max-width:34em;font-size:13px;opacity:.85;background:rgba(255,255,255,.14);border-radius:12px;padding:10px 14px}
+</style></head><body>
+<div id="sp"></div>
+<header><div class="wrap"><a href="#top"><img src="data:image/jpeg;base64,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" alt="Vyoletcom – Color your ideas"></a>
+<nav><a href="#services">Services</a><a href="#packs">Packs</a><a href="#apropos">À propos</a><a href="#contact">Contact</a></nav>
+<div class="hr"><div class="lg" role="group" aria-label="Langue"><button type="button" data-l="fr">FR</button><button type="button" data-l="ar">AR</button><button type="button" data-l="en">EN</button></div><a class="btn d" href="#contact" style="padding:9px 18px;font-size:14px">Devis</a></div></div></header>
+<main id="top">
+<div class="hero"><div class="wrap">
+<h1 data-h="h1"><span class="w"><i style="--d:0.10s">Donnez</i></span> <span class="w"><i style="--d:0.19s">de</i></span> <span class="w"><i style="--d:0.28s">la</i></span> <span class="w"><i style="--d:0.37s">couleur</i></span> <span class="w"><i style="--d:0.46s">à</i></span> <span class="w"><i style="--d:0.55s">vos</i></span> <span class="w"><i style="--d:0.64s">idées.</i></span></h1>
+<p>Vyoletcom est une société d’impression et de publicité. Depuis 2016, nous imprimons, personnalisons et habillons l’image de ceux qui se lancent comme de ceux qui grandissent.</p>
+<div class="bt"><a class="btn" href="#packs">Voir les packs</a><a class="btn o" href="#contact">Demander un devis</a></div>
+</div></div>
+<div class="mq" aria-hidden="true"><div class="tr"><span>Cartes de visite</span><i class="dot"></i><span>Flyers</span><i class="dot"></i><span>Enseignes</span><i class="dot"></i><span>Textile personnalisé</span><i class="dot"></i><span>Stylos</span><i class="dot"></i><span>Bâches</span><i class="dot"></i><span>Plaques plexiglas</span><i class="dot"></i><span>Packs professionnels</span><i class="dot"></i><span>Impression</span><i class="dot"></i><span>Publicité</span><i class="dot"></i><span>Cartes de visite</span><i class="dot"></i><span>Flyers</span><i class="dot"></i><span>Enseignes</span><i class="dot"></i><span>Textile personnalisé</span><i class="dot"></i><span>Stylos</span><i class="dot"></i><span>Bâches</span><i class="dot"></i><span>Plaques plexiglas</span><i class="dot"></i><span>Packs professionnels</span><i class="dot"></i><span>Impression</span><i class="dot"></i><span>Publicité</span><i class="dot"></i></div></div>
+
+<section id="services"><div class="wrap">
+<h2>Tout ce qu’il faut imprimer, au même endroit</h2>
+<p class="lead">De la carte de visite à l’enseigne : un seul interlocuteur, une seule identité visuelle.</p>
+<ul class="svc">
+<li><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M9.5 12h5M9.5 16h5"/></svg></i><b>Papeterie</b><span>Cartes de visite, papier à en-tête, enveloppes, ordonnanciers, chemises.</span></li>
+<li><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4h3l7 4V6L6 10z"/><path d="M17 9a4 4 0 0 1 0 6"/></svg></i><b>Supports publicitaires</b><span>Flyers, brochures, affiches, catalogues, menus.</span></li>
+<li><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></i><b>Grand format</b><span>Bâches, roll-up, kakémonos, panneaux, autocollants vitrine.</span></li>
+<li><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="9" rx="2"/><path d="M12 13v8M8 21h8"/></svg></i><b>Enseignes et plaques</b><span>Plaques plexiglas, enseignes lumineuses, signalétique.</span></li>
+<li><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3 3 6l2 4 3-1v12h8V9l3 1 2-4-5-3a4 4 0 0 1-8 0z"/></svg></i><b>Textile personnalisé</b><span>Blouses, polos, tabliers, casquettes, tenues d’équipe.</span></li>
+<li><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="9" width="16" height="11" rx="1"/><path d="M12 9v11M3 6h18v3H3zM12 6c-2 0-4-1-3-3s3 0 3 3zm0 0c2 0 4-1 3-3s-3 0-3 3z"/></svg></i><b>Objets publicitaires</b><span>Stylos, mugs, sacs, tote bags, cadeaux d’entreprise.</span></li>
+<li><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/></svg></i><b>Emballage</b><span>Sacs, boîtes, étiquettes, gobelets et sachets personnalisés.</span></li>
+<li><i class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20l7-7-4-4-7 7v4zM14 6l4 4M5 20h4"/></svg></i><b>Création graphique</b><span>Logo, charte et mise en page de tous vos supports.</span></li>
+</ul></div></section>
+
+<section id="packs" class="soft"><div class="wrap">
+<h2>Les packs pour bien démarrer</h2>
+<p class="lead">Choisissez un pack, réglez la quantité de chaque article, écrivez votre personnalisation, puis envoyez votre commande sur WhatsApp. Aucun pack ne vous convient ? Composez le vôtre.</p>
+<p id="nojs" class="nojs">Pour choisir vos quantités et remplir votre panier, ouvrez cette page directement dans Chrome ou Safari : elle ne fonctionne pas dans cet aperçu. Vous pouvez aussi nous <a href="https://wa.me/212635306032" target="_blank" rel="noopener">écrire sur WhatsApp</a>.</p>
+<div class="packs" id="packs-grid">
+<article class="pack f" style="--i:0"><h3>Pack Médecin</h3><p class="for">Pour ouvrir ou renouveler un cabinet</p><ul><li>Cartes de visite</li><li>Stylos personnalisés</li><li>Blouses personnalisées</li><li>Chapeaux de médecin personnalisés</li><li>Plaque plexiglas A4</li><li>Ordonnanciers</li><li>Enveloppes à en-tête</li></ul><div><button type="button" class="btn" data-k="0">Choisir ce pack</button></div></article>
+<article class="pack" style="--i:1"><h3>Pack Avocat</h3><p class="for">Pour une image sobre et sérieuse</p><ul><li>Cartes de visite</li><li>Papier à en-tête</li><li>Enveloppes à en-tête</li><li>Chemises à rabat</li><li>Plaque plexiglas A4</li><li>Tampon</li><li>Stylos personnalisés</li></ul><div><button type="button" class="btn d" data-k="1">Choisir ce pack</button></div></article>
+<article class="pack" style="--i:2"><h3>Pack Restaurant et café</h3><p class="for">Pour ouvrir la porte avec du style</p><ul><li>Menus et cartes</li><li>Sets de table</li><li>Tabliers personnalisés</li><li>Gobelets personnalisés</li><li>Sacs personnalisés</li><li>Autocollants</li><li>Enseigne ou panneau</li></ul><div><button type="button" class="btn d" data-k="2">Choisir ce pack</button></div></article>
+<article class="pack" style="--i:3"><h3>Pack Boutique</h3><p class="for">Pour un commerce qui se remarque</p><ul><li>Enseigne ou panneau</li><li>Sacs personnalisés</li><li>Étiquettes</li><li>Cartes de visite</li><li>Autocollants</li><li>Flyers</li><li>Tampon</li></ul><div><button type="button" class="btn d" data-k="3">Choisir ce pack</button></div></article>
+<article class="pack" style="--i:4"><h3>Pack Agent immobilier</h3><p class="for">Pour inspirer confiance dès le premier contact</p><ul><li>Cartes de visite</li><li>Bâches et panneaux</li><li>Kakémono</li><li>Chemises à rabat</li><li>Flyers</li><li>Polos personnalisés</li><li>Stylos personnalisés</li></ul><div><button type="button" class="btn d" data-k="4">Choisir ce pack</button></div></article>
+<article class="pack" style="--i:5"><h3>Pack Auto-entrepreneur</h3><p class="for">Pour lancer son activité à petit budget</p><ul><li>Cartes de visite</li><li>Roll-up</li><li>Flyers</li><li>Tote bags personnalisés</li><li>Autocollants</li><li>Stylos personnalisés</li></ul><div><button type="button" class="btn d" data-k="5">Choisir ce pack</button></div></article>
+<article class="pack" style="--i:6"><h3>Pack Chantier</h3><p class="for">Pour équiper et identifier vos équipes</p><ul><li>Casquettes personnalisées</li><li>Gilets multi-poches</li><li>Gilets de chantier</li><li>Uniformes</li><li>EPI personnalisés</li></ul><div><button type="button" class="btn d" data-k="6">Choisir ce pack</button></div></article>
+<article class="pack" style="--i:7"><h3>Pack École</h3><p class="for">Pour la rentrée et les inscriptions</p><ul><li>Banderole d’inscription</li><li>Flyers</li><li>Cartes de visite</li><li>Papier à en-tête</li><li>Enveloppes à en-tête</li><li>Badges et cartes d’élève</li><li>Blouses personnalisées</li><li>Stylos personnalisés</li><li>Carnets de correspondance</li><li>Diplômes et attestations</li><li>Plaque plexiglas A4</li></ul><div><button type="button" class="btn d" data-k="7">Choisir ce pack</button></div></article>
+<article class="pack cu" style="--i:8"><h3>Pack sur mesure</h3><p class="for">Composez le vôtre, article par article</p><ul><li>Choisissez vos articles</li><li>Fixez vos quantités</li><li>Décrivez votre projet</li></ul><div><button type="button" class="btn d" data-k="8">Choisir ce pack</button></div></article>
+</div></div></section>
+
+<section id="apropos"><div class="wrap">
+<div class="about">
+<div class="since cnt" data-from="2000" data-to="2016">2016</div>
+<div><h2>Une expérience qui se voit à l’impression</h2>
+<p>Depuis 2016, Vyoletcom accompagne entreprises, professions libérales et commerçants depuis Casablanca. Notre métier : transformer une idée en supports concrets, soignés et cohérents entre eux.</p>
+<p data-h="sig">Notre signature, <i>Color your ideas</i>, résume notre façon de travailler : de la couleur, du soin et des délais tenus.</p></div>
+</div>
+<div class="stats">
+<div><b class="cnt" data-to="100" data-pre="+">+100</b><span>clients fidèles qui nous font confiance</span></div>
+<div><b class="cnt" data-to="7" data-pre="+" data-suf="k">+7k</b><span>commandes réalisées avec succès</span></div>
+<div><b>Casablanca</b><span>notre atelier et notre équipe</span></div>
+</div>
+</div></section>
+
+<section class="soft"><div class="wrap">
+<h2>Comment ça marche</h2>
+<p class="lead">Quatre étapes, du premier message à la livraison.</p>
+<ol class="steps">
+<li><b>Vous nous contactez</b><span>Dites-nous votre activité et ce dont vous avez besoin.</span></li>
+<li><b>Nous créons la maquette</b><span>Vos supports sont conçus à vos couleurs.</span></li>
+<li><b>Vous validez</b><span>Rien n’est imprimé sans votre accord.</span></li>
+<li><b>Nous imprimons et livrons</b><span>Production soignée, puis remise de votre commande.</span></li>
+</ol></div></section>
+
+<section id="contact" class="cta"><div class="wrap"><div>
+<h2>Parlons de votre projet</h2>
+<p id="cm">Écrivez-nous sur WhatsApp : nous vous répondons avec un devis adapté.</p>
+<a class="btn d wl" id="wa" href="https://wa.me/212635306032">Écrire sur WhatsApp</a>
+<p class="pv" id="pv" hidden>Aperçu : l’appel et l’ouverture des applications ne fonctionnent pas dans cet aperçu. Ils fonctionnent sur le site publié (GitHub / votre domaine).</p>
+<div class="ct"><a class="tel" href="tel:+212635306032">0635 30 60 32</a><a class="gm" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=vyoletcom@gmail.com&amp;su=Demande%20de%20devis" target="_blank" rel="noopener">vyoletcom@gmail.com</a><a class="ig" href="https://instagram.com/vyoletcom" target="_blank" rel="noopener">Instagram : @vyoletcom</a></div>
+</div></div></section>
+</main>
+<footer><div class="wrap">
+<img src="data:image/jpeg;base64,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" alt="Logo Vyoletcom">
+<div><p><b>Vyoletcom</b> – Color your ideas</p><p>Impression et publicité depuis 2016</p></div>
+<div><p>Tél. : <a class="tel" href="tel:+212635306032">0635 30 60 32</a></p><p>Email : <a class="gm" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=vyoletcom@gmail.com&amp;su=Demande%20de%20devis" target="_blank" rel="noopener">vyoletcom@gmail.com</a></p><p>Instagram : <a class="ig" href="https://instagram.com/vyoletcom" target="_blank" rel="noopener">@vyoletcom</a></p></div>
+</div></footer>
+<div id="ov" class="ov" hidden><div id="dlg" role="dialog" aria-modal="true" aria-label="Quantités et panier"></div></div>
+<div id="toast" class="toast" role="status"></div>
+<button type="button" id="fab" class="fab" hidden>Panier <b id="fn">0</b></button>
+<script>
+window.onerror=function(m){document.documentElement.classList.remove("js");var n=document.getElementById("nojs");if(n){n.hidden=false;n.textContent="Le panier ne s’est pas chargé ("+m+"). Ouvrez cette page directement dans Chrome ou Safari."}};
+if(!Element.prototype.closest){Element.prototype.closest=function(s){var e=this;while(e&&e.nodeType==1){if((e.matches||e.msMatchesSelector||e.webkitMatchesSelector).call(e,s))return e;e=e.parentNode}return null}}
+try{if(history.scrollRestoration)history.scrollRestoration="manual";if(location.hash)history.replaceState(null,"",location.pathname+location.search)}catch(x){}
+scrollTo(0,0);addEventListener("load",function(){scrollTo(0,0)});
+
+var RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
+var N="212635306032",B=[500,1000,2500,5000];
+var I={cv:["Cartes de visite",B],sty:["Stylos personnalisés",50],blouse:["Blouses personnalisées",1,3],chap:["Chapeaux de médecin personnalisés",1],plex:["Plaque plexiglas A4",1],ord:["Ordonnanciers",1],env:["Enveloppes à en-tête",B],pap:["Papier à en-tête",B],chem:["Chemises à rabat",1],tamp:["Tampon",1],menu:["Menus et cartes",1],sets:["Sets de table",B],tab:["Tabliers personnalisés",1],gob:["Gobelets personnalisés",B],sac:["Sacs personnalisés",B],auto:["Autocollants",B],ens:["Enseigne ou panneau",1],etiq:["Étiquettes",B],fly:["Flyers",B],bache:["Bâches et panneaux",1],kak:["Kakémono",1],polo:["Polos personnalisés",1],roll:["Roll-up",1],tote:["Tote bags personnalisés",1],casq:["Casquettes personnalisées",1],gmp:["Gilets multi-poches",1,3],gch:["Gilets de chantier",1,3],unif:["Uniformes",1],epi:["EPI personnalisés",1],ban:["Banderole d’inscription",1],badge:["Badges et cartes d’élève",1],carnet:["Carnets de correspondance",1],dip:["Diplômes et attestations",1]};
+var P=[
+["Pack Médecin","Pour ouvrir ou renouveler un cabinet",["cv","sty","blouse","chap","plex","ord","env"],1],
+["Pack Avocat","Pour une image sobre et sérieuse",["cv","pap","env","chem","plex","tamp","sty"]],
+["Pack Restaurant et café","Pour ouvrir la porte avec du style",["menu","sets","tab","gob","sac","auto","ens"]],
+["Pack Boutique","Pour un commerce qui se remarque",["ens","sac","etiq","cv","auto","fly","tamp"]],
+["Pack Agent immobilier","Pour inspirer confiance dès le premier contact",["cv","bache","kak","chem","fly","polo","sty"]],
+["Pack Auto-entrepreneur","Pour lancer son activité à petit budget",["cv","roll","fly","tote","auto","sty"]],
+["Pack Chantier","Pour équiper et identifier vos équipes",["casq","gmp","gch","unif","epi"]],
+["Pack École","Pour la rentrée et les inscriptions",["ban","fly","cv","pap","env","badge","blouse","sty","carnet","dip","plex"]],
+["Pack sur mesure","Composez le vôtre, article par article",Object.keys(I),0,1,["Choisissez vos articles","Fixez vos quantités","Décrivez votre projet"]]
+];
+var g=document.getElementById("packs-grid"),ov=document.getElementById("ov"),dlg=document.getElementById("dlg"),fab=document.getElementById("fab"),cart=[],cur=0;
+var nj=document.getElementById("nojs");if(nj)nj.hidden=true;
+try{cart=JSON.parse(localStorage.getItem("vy_cart")||"[]")}catch(x){cart=[]}
+function save(){try{localStorage.setItem("vy_cart",JSON.stringify(cart))}catch(x){}fab.hidden=!cart.length;document.getElementById("fn").textContent=cart.length}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function show(html){dlg.innerHTML=html;ov.hidden=false;document.documentElement.classList.add("lock");dlg.scrollTop=0}
+function close_(){ov.hidden=true;document.documentElement.classList.remove("lock")}
+function wa(){var m="Bonjour Vyoletcom, je souhaite passer la commande suivante :\n";cart.forEach(function(e){m+="\n*"+e.n+"*\n"+(e.l.length?e.l.map(function(x){return"- "+x[0]+" : "+x[1]}).join("\n"):"(articles à préciser)")+(e.t?"\nPersonnalisation : "+e.t:"")+"\n"});return"https://wa.me/"+N+"?text="+encodeURIComponent(m)}
+function head(t,s){return'<div class="dh"><div><h3>'+t+'</h3><p>'+s+'</p></div><button type="button" data-x aria-label="Fermer">×</button></div>'}
+function openPack(k){cur=k;var p=P[k],cu=!!p[4];
+var rows=p[2].map(function(i){var d=I[i],m=d[2]||0,c;
+if(Array.isArray(d[1])){c='<select><option value="0">'+tr("Non inclus")+'</option>'+d[1].map(function(v,x){return'<option value="'+v+'"'+(x==0?" selected":"")+'>'+v+'</option>'}).join("")+'<option value="o">'+tr("Autre quantité…")+'</option></select><input type="number" min="1" placeholder="'+tr("Qté")+'" hidden>'+(i=="cv"?'<select class="fc"><option value="recto">'+tr("Recto")+'</option><option value="recto verso">'+tr("Recto verso")+'</option></select>':'')}
+else{c='<button type="button" data-d="-1" aria-label="Moins">−</button><input type="number" min="0" step="'+d[1]+'" data-m="'+m+'" value="'+(m||d[1])+'"><button type="button" data-d="1" aria-label="Plus">+</button>'}
+return'<div class="r'+(cu?" off":"")+'" data-i="'+i+'"><label>'+(cu?'<input type="checkbox" class="pick"> ':'')+tr(d[0])+(m?'<small class="mn">'+tr("À partir de {n} pièces").replace("{n}",m)+'</small>':'')+'</label><div class="c">'+c+'</div></div>'}).join("");
+show(head(tr(p[0]),tr(p[1]))+'<div class="db"><p class="st">'+tr(cu?"Cochez les articles que vous voulez, puis réglez les quantités":"Choisissez la quantité de chaque article")+'</p>'+rows+'<label class="t" for="note">'+tr(cu?"Décrivez votre pack":"Personnalisation")+'</label><textarea id="note" placeholder="'+tr(cu?"Écrivez ici tout ce que vous voulez commander et imprimer…":"Écrivez ici ce que vous voulez imprimer : nom, titre, téléphone, adresse, couleurs, texte…")+'"></textarea><small>'+tr("Vous avez un logo ? Envoyez-le sur WhatsApp après votre commande.")+'</small><p class="er" id="er" hidden>'+tr("Choisissez au moins un article ou décrivez votre projet.")+'</p><button type="button" class="btn d" data-add>'+tr("Ajouter au panier")+'</button><button type="button" class="btn o2" data-x>'+tr("Retour aux packs")+'</button></div>')}
+function read(){var L=[];Array.prototype.forEach.call(dlg.querySelectorAll(".r"),function(r){if(r.classList.contains("off"))return;var s=r.querySelector("select"),n=r.querySelector(".c input"),q;
+if(s){if(s.value=="o"){n.hidden=false;q=+n.value}else{n.hidden=true;q=+s.value}}else{q=+n.value;var m=+n.dataset.m;if(q>0&&q<m)q=m}
+q=Math.floor(q)||0;var fc=r.querySelector(".fc");if(q>0)L.push([I[r.dataset.i][0]+(fc?" ("+fc.value+")":""),q,r.dataset.i,fc?fc.value:""])});return L}
+function add(){var L=read(),t=document.getElementById("note").value.trim();if(!L.length&&!t){document.getElementById("er").hidden=false;return}
+cart.push({n:P[cur][0],l:L,t:t});save();openCart()}
+function openCart(){var h=head(tr("Mon panier"),cart.length+" "+tr(cart.length>1?"packs":"pack"))+'<div class="db">';
+if(!cart.length){h+='<p class="empty">'+tr("Votre panier est vide. Choisissez un pack pour commencer.")+'</p><button type="button" class="btn d" data-x>'+tr("Voir les packs")+'</button>'}
+else{cart.forEach(function(e,j){h+='<div class="ci"><div class="ch"><b>'+esc(tr(e.n))+'</b><button type="button" data-rm="'+j+'">'+tr("Supprimer")+'</button></div><ul>'+e.l.map(function(x){return"<li><span>"+esc(x[2]&&I[x[2]]?tr(I[x[2]][0])+(x[3]?" ("+tr(x[3]=="recto"?"Recto":"Recto verso")+")":""):x[0])+"</span><b>"+x[1]+"</b></li>"}).join("")+'</ul>'+(e.t?'<p class="cn">'+esc(e.t)+'</p>':'')+'</div>'});
+h+='<button type="button" class="btn d" data-send>'+tr("Commander sur WhatsApp")+'</button><button type="button" class="btn o2" data-x>'+tr("Ajouter un autre pack")+'</button>'}
+show(h+'</div>')}
+g.addEventListener("click",function(e){var b=e.target.closest("[data-k]");if(b){e.preventDefault();openPack(+b.dataset.k)}});
+fab.addEventListener("click",openCart);
+ov.addEventListener("click",function(e){var t=e.target;if(t===ov||t.closest("[data-x]"))return close_();if(t.closest("[data-send]")){if(window.MOB){appGo("whatsapp://send?phone="+N+"&text="+wa().split("text=")[1],wa());return}var w=window.open(wa(),"_blank");if(!w)location.href=wa();return}if(t.closest("[data-add]"))return add();
+var r=t.closest("[data-rm]");if(r){cart.splice(+r.dataset.rm,1);save();return openCart()}
+var b=t.closest("[data-d]");if(b){var n=b.parentNode.querySelector("input"),s=+n.step,m=+n.dataset.m,v=+n.value||0;
+if(+b.dataset.d>0){v=v==0?(m||s):v+s}else{v=v-s;if(m&&v<m)v=0;if(v<0)v=0}n.value=v}});
+ov.addEventListener("change",function(e){var n=e.target;if(n.classList&&n.classList.contains("pick")){n.closest(".r").classList.toggle("off",!n.checked)}if(n.dataset&&n.dataset.m){var m=+n.dataset.m,v=Math.floor(+n.value)||0;if(m&&v>0&&v<m)v=m;n.value=v}if(n.tagName=="SELECT")read()});
+document.addEventListener("keydown",function(e){if(e.key=="Escape")close_()});
+var D=[
+["Services","Services","الخدمات"],["Packs","Packs","الباقات"],["À propos","About","من نحن"],["Contact","Contact","اتصل بنا"],["Devis","Quote","طلب عرض"],
+["Vyoletcom est une société d’impression et de publicité. Depuis 2016, nous imprimons, personnalisons et habillons l’image de ceux qui se lancent comme de ceux qui grandissent.","Vyoletcom is a printing and advertising company. Since 2016, we have been printing, customizing and shaping the image of those who are just starting out and those who are growing.","Vyoletcom شركة متخصصة في الطباعة والإعلان. منذ 2016 ونحن نطبع ونخصّص ونصنع صورة كل من ينطلق في مشروعه وكل من يكبر."],
+["Voir les packs","See the packs","عرض الباقات"],["Demander un devis","Request a quote","اطلب عرض سعر"],
+["Cartes de visite","Business cards","بطاقات الزيارة"],["Flyers","Flyers","الفلايرز"],["Enseignes","Signs","اللافتات"],["Textile personnalisé","Custom apparel","ملابس مخصصة"],["Stylos","Pens","أقلام"],["Bâches","Banners","البانرات"],["Plaques plexiglas","Plexiglass plaques","لوحات بليكسيغلاس"],["Packs professionnels","Professional packs","باقات احترافية"],["Impression","Printing","الطباعة"],["Publicité","Advertising","الإعلان"],
+["Tout ce qu’il faut imprimer, au même endroit","Everything you need to print, in one place","كل ما تحتاج إلى طباعته، في مكان واحد"],
+["De la carte de visite à l’enseigne : un seul interlocuteur, une seule identité visuelle.","From business cards to signs: one contact, one visual identity.","من بطاقة الزيارة إلى اللافتة: مُحاوِر واحد وهوية بصرية واحدة."],
+["Papeterie","Stationery","القرطاسية"],["Cartes de visite, papier à en-tête, enveloppes, ordonnanciers, chemises.","Business cards, letterheads, envelopes, prescription pads, folders.","بطاقات الزيارة، الأوراق الرسمية، الأظرفة، دفاتر الوصفات، الملفات."],
+["Supports publicitaires","Advertising materials","الدعامات الإعلانية"],["Flyers, brochures, affiches, catalogues, menus.","Flyers, brochures, posters, catalogs, menus.","مطويات، كتيبات، ملصقات، كتالوجات، قوائم الطعام."],
+["Grand format","Large format","الطباعة الكبيرة"],["Bâches, roll-up, kakémonos, panneaux, autocollants vitrine.","Banners, roll-ups, kakemonos, panels, window stickers.","بانرات، رول أب، كاكيمونو، لوحات، ملصقات الواجهات."],
+["Enseignes et plaques","Signs and plaques","اللافتات واللوحات"],["Plaques plexiglas, enseignes lumineuses, signalétique.","Plexiglass plaques, illuminated signs, signage.","لوحات بليكسيغلاس، لافتات مضيئة، علامات إرشادية."],
+["Blouses, polos, tabliers, casquettes, tenues d’équipe.","Lab coats, polo shirts, aprons, caps, team uniforms.","بلوزات، قمصان بولو، مآزر، قبعات، أزياء الفرق."],
+["Objets publicitaires","Promotional items","الهدايا الإعلانية"],["Stylos, mugs, sacs, tote bags, cadeaux d’entreprise.","Pens, mugs, bags, tote bags, corporate gifts.","أقلام، أكواب، حقائب، أكياس قماشية، هدايا الشركات."],
+["Emballage","Packaging","التغليف"],["Sacs, boîtes, étiquettes, gobelets et sachets personnalisés.","Custom bags, boxes, labels, cups and pouches.","أكياس وعلب وملصقات وأكواب مخصصة."],
+["Création graphique","Graphic design","التصميم الغرافيكي"],["Logo, charte et mise en page de tous vos supports.","Logo, brand guidelines and layout for all your materials.","الشعار والهوية البصرية وتصميم جميع دعاماتك."],
+["Les packs pour bien démarrer","Starter packs to get going","باقات للانطلاقة الصحيحة"],
+["Choisissez un pack, réglez la quantité de chaque article, écrivez votre personnalisation, puis envoyez votre commande sur WhatsApp. Aucun pack ne vous convient ? Composez le vôtre.","Choose a pack, set the quantity of each item, write your customization, then send your order on WhatsApp. No pack suits you? Build your own.","اختر باقة، حدّد كمية كل منتج، اكتب تخصيصك، ثم أرسل طلبك عبر واتساب. لا تناسبك أي باقة؟ ركّب باقتك بنفسك."],
+["Pack Médecin","Doctor Pack","باقة الطبيب"],["Pour ouvrir ou renouveler un cabinet","To open or refresh a practice","لفتح عيادة أو تجديدها"],
+["Pack Avocat","Lawyer Pack","باقة المحامي"],["Pour une image sobre et sérieuse","For a sober, professional image","لصورة رصينة وجادة"],
+["Pack Restaurant et café","Restaurant & Café Pack","باقة المطعم والمقهى"],["Pour ouvrir la porte avec du style","To open your doors in style","لافتتاح أنيق"],
+["Pack Boutique","Shop Pack","باقة المتجر"],["Pour un commerce qui se remarque","For a business that stands out","لمتجر يلفت الأنظار"],
+["Pack Agent immobilier","Real Estate Agent Pack","باقة الوكيل العقاري"],["Pour inspirer confiance dès le premier contact","To inspire trust from the first contact","لكسب الثقة من أول لقاء"],
+["Pack Auto-entrepreneur","Freelancer Pack","باقة المقاول الذاتي"],["Pour lancer son activité à petit budget","To launch your activity on a small budget","لإطلاق نشاطك بميزانية صغيرة"],
+["Pack Chantier","Construction Site Pack","باقة الورش"],["Pour équiper et identifier vos équipes","To equip and identify your teams","لتجهيز فرقك وتمييزها"],
+["Pack École","School Pack","باقة المدرسة"],["Pour la rentrée et les inscriptions","For back-to-school and enrollment","للدخول المدرسي والتسجيل"],
+["Pack sur mesure","Custom Pack","باقة حسب الطلب"],["Composez le vôtre, article par article","Build your own, item by item","ركّب باقتك منتجًا بعد منتج"],
+["Choisissez vos articles","Choose your items","اختر منتجاتك"],["Fixez vos quantités","Set your quantities","حدّد كمياتك"],["Décrivez votre projet","Describe your project","صف مشروعك"],
+["Choisir ce pack","Choose this pack","اختر هذه الباقة"],["Composer mon pack","Build my pack","ركّب باقتي"],
+["Stylos personnalisés","Custom pens","أقلام مخصصة"],["Blouses personnalisées","Custom lab coats","بلوزات مخصصة"],["Chapeaux de médecin personnalisés","Custom medical caps","قبعات طبية مخصصة"],["Plaque plexiglas A4","A4 plexiglass plaque","لوحة بليكسيغلاس A4"],["Ordonnanciers","Prescription pads","دفاتر الوصفات"],["Enveloppes à en-tête","Letterhead envelopes","أظرفة بترويسة"],["Papier à en-tête","Letterhead paper","أوراق بترويسة"],["Chemises à rabat","Flap folders","ملفات بغطاء"],["Tampon","Stamp","خاتم"],["Menus et cartes","Menus and cards","قوائم وبطاقات"],["Sets de table","Placemats","أغطية موائد"],["Tabliers personnalisés","Custom aprons","مآزر مخصصة"],["Gobelets personnalisés","Custom cups","أكواب مخصصة"],["Sacs personnalisés","Custom bags","حقائب مخصصة"],["Autocollants","Stickers","ملصقات"],["Enseigne ou panneau","Sign or panel","لافتة أو لوحة"],["Étiquettes","Labels","ملصقات تعريفية"],["Bâches et panneaux","Banners and panels","بانرات ولوحات"],["Kakémono","Kakemono","كاكيمونو"],["Polos personnalisés","Custom polo shirts","قمصان بولو مخصصة"],["Roll-up","Roll-up","رول أب"],["Tote bags personnalisés","Custom tote bags","أكياس قماشية مخصصة"],["Casquettes personnalisées","Custom caps","قبعات مخصصة"],["Gilets multi-poches","Multi-pocket vests","سترات متعددة الجيوب"],["Gilets de chantier","Safety vests","سترات الورش"],["Uniformes","Uniforms","أزياء موحدة"],["EPI personnalisés","Custom PPE","معدات حماية فردية مخصصة"],["Banderole d’inscription","Enrollment banner","لافتة التسجيل"],["Badges et cartes d’élève","Badges and student cards","شارات وبطاقات التلاميذ"],["Carnets de correspondance","Correspondence notebooks","دفاتر المراسلة"],["Diplômes et attestations","Diplomas and certificates","شهادات وتصاريح"],
+["Une expérience qui se voit à l’impression","Experience you can see in every print","خبرة تظهر في كل طباعة"],
+["Depuis 2016, Vyoletcom accompagne entreprises, professions libérales et commerçants depuis Casablanca. Notre métier : transformer une idée en supports concrets, soignés et cohérents entre eux.","Since 2016, Vyoletcom has been supporting companies, professionals and shopkeepers from Casablanca. Our craft: turning an idea into concrete, polished and consistent materials.","منذ 2016 ترافق Vyoletcom الشركات وأصحاب المهن الحرة والتجار انطلاقًا من الدار البيضاء. مهنتنا: تحويل الفكرة إلى دعامات ملموسة ومتقنة ومتناسقة."],
+["clients fidèles qui nous font confiance","loyal clients who trust us","عميل وفيّ يثق بنا"],["commandes réalisées avec succès","orders successfully completed","طلبية أُنجزت بنجاح"],["Casablanca","Casablanca","الدار البيضاء"],["notre atelier et notre équipe","our workshop and our team","ورشتنا وفريقنا"],
+["Comment ça marche","How it works","كيف نعمل"],["Quatre étapes, du premier message à la livraison.","Four steps, from the first message to delivery.","أربع خطوات، من أول رسالة إلى التسليم."],
+["Vous nous contactez","You contact us","تتواصل معنا"],["Dites-nous votre activité et ce dont vous avez besoin.","Tell us about your business and what you need.","أخبرنا بنشاطك وما تحتاجه."],
+["Nous créons la maquette","We create the mockup","نصمّم النموذج"],["Vos supports sont conçus à vos couleurs.","Your materials are designed in your colors.","تُصمَّم دعاماتك بألوانك."],
+["Vous validez","You approve","تصادق عليه"],["Rien n’est imprimé sans votre accord.","Nothing is printed without your approval.","لا شيء يُطبع دون موافقتك."],
+["Nous imprimons et livrons","We print and deliver","نطبع ونسلّم"],["Production soignée, puis remise de votre commande.","Careful production, then delivery of your order.","إنتاج متقن ثم تسليم طلبك."],
+["Parlons de votre projet","Let’s talk about your project","لنتحدث عن مشروعك"],["Écrivez-nous sur WhatsApp : nous vous répondons avec un devis adapté.","Message us on WhatsApp: we will reply with a tailored quote.","راسلنا عبر واتساب: نرد عليك بعرض سعر مناسب."],["Écrire sur WhatsApp","Write on WhatsApp","اكتب لنا على واتساب"],
+["Impression et publicité depuis 2016","Printing and advertising since 2016","طباعة وإعلان منذ 2016"],["Tél. :","Tel.:","الهاتف:"],["Email :","Email:","البريد:"],["Panier","Cart","السلة"],
+["Choisissez la quantité de chaque article","Choose the quantity of each item","اختر كمية كل منتج"],["Non inclus","Not included","غير مشمول"],["Autre quantité…","Other quantity…","كمية أخرى…"],["Qté","Qty","الكمية"],
+["À partir de {n} pièces","From {n} pieces","ابتداءً من {n} قطع"],["Recto","Front only","وجه واحد"],["Recto verso","Double-sided","وجهان"],["Personnalisation","Customization","التخصيص"],["Décrivez votre pack","Describe your pack","صف باقتك"],
+["Écrivez ici tout ce que vous voulez commander et imprimer…","Write here everything you want to order and print…","اكتب هنا كل ما تريد طلبه وطباعته…"],
+["Écrivez ici ce que vous voulez imprimer : nom, titre, téléphone, adresse, couleurs, texte…","Write here what you want printed: name, title, phone, address, colors, text…","اكتب هنا ما تريد طباعته: الاسم، اللقب، الهاتف، العنوان، الألوان، النص…"],
+["Vous avez un logo ? Envoyez-le sur WhatsApp après votre commande.","Have a logo? Send it on WhatsApp after your order.","لديك شعار؟ أرسله عبر واتساب بعد طلبك."],
+["Choisissez au moins un article ou décrivez votre projet.","Choose at least one item or describe your project.","اختر منتجًا واحدًا على الأقل أو صف مشروعك."],
+["Ajouter au panier","Add to cart","أضف إلى السلة"],["Retour aux packs","Back to packs","العودة إلى الباقات"],["Mon panier","My cart","سلتي"],["pack","pack","باقة"],["packs","packs","باقات"],
+["Votre panier est vide. Choisissez un pack pour commencer.","Your cart is empty. Choose a pack to get started.","سلتك فارغة. اختر باقة للبدء."],
+["Supprimer","Remove","حذف"],["Commander sur WhatsApp","Order on WhatsApp","اطلب عبر واتساب"],["Numéro copié","Number copied","تم نسخ الرقم"],["Ajouter un autre pack","Add another pack","أضف باقة أخرى"],["Cochez les articles que vous voulez, puis réglez les quantités","Tick the items you want, then set the quantities","حدّد المنتجات التي تريدها ثم اضبط الكميات"]
+],M={},H={h1:["Give your ideas some color.","أعطِ أفكارك ألوانها."],sig:["Our signature, <i>Color your ideas</i>, sums up how we work: color, care and deadlines kept.","شعارنا <i>Color your ideas</i> يلخّص طريقة عملنا: لون وعناية والتزام بالآجال."]},LG="fr";
+D.forEach(function(r){M[r[0]]=[r[1],r[2]]});
+try{LG=localStorage.getItem("vy_l")||"fr"}catch(x){}if(!/^(fr|ar|en)$/.test(LG))LG="fr";
+function tr(s){var m=M[s];return LG=="fr"||!m?s:m[LG=="en"?0:1]}
+function words(s,na){return'<span class="'+(na?"na":"")+'" style="display:contents">'+s.split(" ").map(function(w,k){return'<span class="w"><i style="--d:'+(.1+.09*k).toFixed(2)+'s">'+w+'</i></span>'}).join(" ")+'</span>'}
+function setLang(l,init){LG=l;try{localStorage.setItem("vy_l",l)}catch(x){}
+var de=document.documentElement;de.lang=l;de.dir=l=="ar"?"rtl":"ltr";
+Array.prototype.forEach.call(document.querySelectorAll("[data-l]"),function(b){b.setAttribute("aria-pressed",b.dataset.l==l)});
+Array.prototype.forEach.call(document.querySelectorAll("[data-h]"),function(e){if(e.__o==null)e.__o=e.innerHTML;var k=e.dataset.h;
+if(k=="h1"){if(l=="fr"){if(!init){e.innerHTML=e.__o;e.classList.add("na")}}else{e.classList.add("na");e.textContent=H.h1[l=="en"?0:1]}}else e.innerHTML=l=="fr"?e.__o:H[k][l=="en"?0:1]});
+if(init&&l=="fr")return;
+var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,null,false),n,a=[];while(n=w.nextNode())a.push(n);
+a.forEach(function(n){var p=n.parentNode.nodeName;if(p=="SCRIPT"||p=="STYLE")return;var k=n.__fr;if(!k){var s=n.nodeValue.trim();if(!M[s])return;k=n.__fr=s;n.__w=[n.nodeValue.match(/^\s*/)[0],n.nodeValue.match(/\s*$/)[0]]}n.nodeValue=n.__w[0]+tr(k)+n.__w[1]})}
+document.addEventListener("click",function(e){var b=e.target.closest("[data-l]");if(b)setLang(b.dataset.l)});
+setLang(LG,true);
+
+(function(){var sp=document.getElementById("sp"),hd=document.querySelector("header"),L2=Array.prototype.slice.call(document.querySelectorAll("nav a[href^='#']")),secs=L2.map(function(a){return document.querySelector(a.getAttribute("href"))}),tk=0;
+function on(){tk=0;var y=window.pageYOffset||0,H=document.documentElement.scrollHeight-innerHeight;sp.style.width=(H>0?y/H*100:0)+"%";hd.classList.toggle("sc",y>8);var cur=-1;secs.forEach(function(s,i){if(s&&s.getBoundingClientRect().top<innerHeight*.35)cur=i});L2.forEach(function(a,i){a.classList.toggle("act",i==cur)})}
+addEventListener("scroll",function(){if(!tk){tk=1;requestAnimationFrame(on)}},{passive:true});addEventListener("resize",on);on()})();
+(function(){var tt;function toast(m){var t=document.getElementById("toast");t.textContent=m;t.classList.add("on");clearTimeout(tt);tt=setTimeout(function(){t.classList.remove("on")},2600)}
+Array.prototype.forEach.call(document.querySelectorAll("a.tel"),function(a){a.addEventListener("click",function(e){var emb=false;try{emb=window.self!==window.top}catch(x){emb=true}
+if(window.self!==window.top||!matchMedia("(pointer:coarse)").matches){e.preventDefault();var n="0635306032",ok=function(){toast(tr("Numéro copié")+" : 06 35 30 60 32")};
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(n).then(ok,ok)}else{var i=document.createElement("input");i.value=n;document.body.appendChild(i);i.select();try{document.execCommand("copy")}catch(x){}document.body.removeChild(i);ok()}}})})})();
+(function(){var ua=navigator.userAgent,ios=/iPad|iPhone|iPod/.test(ua)||(navigator.platform=="MacIntel"&&navigator.maxTouchPoints>1),and=/Android/.test(ua);var emb=true;try{emb=window.self!==window.top}catch(x){}window.EMB=emb;window.MOB=(ios||and)&&!emb;
+window.appGo=function(url,fb){var t=setTimeout(function(){if(!document.hidden)location.href=fb},1500);var f=function(){if(document.hidden){clearTimeout(t);document.removeEventListener("visibilitychange",f)}};document.addEventListener("visibilitychange",f);location.href=url};
+function on(sel,fn){Array.prototype.forEach.call(document.querySelectorAll(sel),function(a){a.addEventListener("click",function(e){if(!window.MOB)return;e.preventDefault();fn(a)})})}
+var S="Demande de devis",E=encodeURIComponent;
+on("a.ig",function(){if(and)location.href="intent://instagram.com/_u/vyoletcom/#Intent;package=com.instagram.android;scheme=https;S.browser_fallback_url="+E("https://www.instagram.com/vyoletcom")+";end";else appGo("instagram://user?username=vyoletcom","https://www.instagram.com/vyoletcom")});
+on("a.gm",function(){if(and)location.href="intent:vyoletcom@gmail.com?subject="+E(S)+"#Intent;scheme=mailto;package=com.google.android.gm;S.browser_fallback_url="+E("https://mail.google.com/mail/?view=cm&fs=1&to=vyoletcom@gmail.com&su="+E(S))+";end";else appGo("googlegmail:///co?to=vyoletcom@gmail.com&subject="+E(S),"mailto:vyoletcom@gmail.com?subject="+E(S))});
+on("a.wl",function(){appGo("whatsapp://send?phone="+N,"https://wa.me/"+N)})})();
+if(window.EMB){var pv=document.getElementById("pv");if(pv)pv.hidden=false}
+save();
+(function(){var cs=document.querySelectorAll(".cnt");function run(el){var to=+el.dataset.to,from=+el.dataset.from||0,pre=el.dataset.pre||"",suf=el.dataset.suf||"",t0=performance.now();(function f(t){var p=Math.min(1,(t-t0)/1600),v=from+Math.round((to-from)*(1-Math.pow(1-p,3)));el.textContent=pre+v+suf;if(p<1)requestAnimationFrame(f)})(t0)}
+if(RM||!window.IntersectionObserver)return;var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){o.unobserve(e.target);run(e.target)}})},{threshold:.6});Array.prototype.forEach.call(cs,function(c){o.observe(c)})})();
+var R=[];function rv(sel,cls,step){Array.prototype.forEach.call(document.querySelectorAll(sel),function(e,i){e.classList.add("rv");if(cls)e.classList.add(cls);e.style.setProperty("--d",((i%4)*(step||0))+"ms");R.push(e)})}
+rv("h2");rv(".lead");rv(".svc li","",70);rv(".pack","",90);rv(".about .since","l");rv(".about>div:last-child","r");rv(".stats>div","z",110);rv(".steps li","",110);rv(".cta .wrap>div","z");
+function chk(){var H=innerHeight*.9;R=R.filter(function(e){if(e.getBoundingClientRect().top<H){e.classList.add("in");return false}return true})}
+if(!RM){addEventListener("scroll",chk,{passive:true});addEventListener("resize",chk);addEventListener("load",chk);document.documentElement.classList.add("js");chk()}
+</script></body></html>
