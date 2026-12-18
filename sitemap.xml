@@ -1,9 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://vyoletcom.net/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <image:image><image:loc>https://vyoletcom.net/images/broderie-textile.webp</image:loc></image:image>
+    <image:image><image:loc>https://vyoletcom.net/images/catalogue-gadgets-objets-publicitaires.webp</image:loc></image:image>
+    <image:image><image:loc>https://vyoletcom.net/images/catalogue-techniques-impression.webp</image:loc></image:image>
+    <image:image><image:loc>https://vyoletcom.net/images/decoupe.webp</image:loc></image:image>
+    <image:image><image:loc>https://vyoletcom.net/images/impression-dtf.webp</image:loc></image:image>
+    <image:image><image:loc>https://vyoletcom.net/images/impression-eco-solvant.webp</image:loc></image:image>
+    <image:image><image:loc>https://vyoletcom.net/images/impression-numerique.webp</image:loc></image:image>
+    <image:image><image:loc>https://vyoletcom.net/images/impression-offset.webp</image:loc></image:image>
+    <image:image><image:loc>https://vyoletcom.net/images/impression-uv.webp</image:loc></image:image>
+    <image:image><image:loc>https://vyoletcom.net/images/laser-co2.webp</image:loc></image:image>
+    <image:image><image:loc>https://vyoletcom.net/images/laser.webp</image:loc></image:image>
+    <image:image><image:loc>https://vyoletcom.net/images/logo-vyoletcom-icone.jpg</image:loc></image:image>
+    <image:image><image:loc>https://vyoletcom.net/images/logo-vyoletcom.jpg</image:loc></image:image>
+    <image:image><image:loc>https://vyoletcom.net/images/serigraphie-textile.webp</image:loc></image:image>
+    <image:image><image:loc>https://vyoletcom.net/images/sublimation.webp</image:loc></image:image>
+    <image:image><image:loc>https://vyoletcom.net/images/tampographie.webp</image:loc></image:image>
+    <image:image><image:loc>https://vyoletcom.net/og-image.jpg</image:loc></image:image>
   </url>
 </urlset>
